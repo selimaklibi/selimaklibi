@@ -1,4 +1,4 @@
-### Hi, I'm Selima 👋
+### Hi, I'm Selima 
 
 MSc student in **Quantitative Economics** (Data-Driven Decisions track) at **Université Paris Dauphine-PSL**,
 after a BSc double degree in **Economics & Mathematics** (Université Paris-Saclay).
